@@ -1,0 +1,36 @@
+{
+  "faqs": [
+    {
+      "question": "What are your shipping options?",
+      "answer": "We offer standard, expedited, and overnight shipping. Standard takes 3-5 business days, expedited takes 2 days, and overnight is delivered the next business day."
+    },
+    {
+      "question": "How can I track my order?",
+      "answer": "Once your order ships, you will receive an email with a tracking number and a link to the carrier's website."
+    },
+    {
+      "question": "What is your return policy?",
+      "answer": "We accept returns within 30 days of purchase. Items must be in their original condition and packaging. Please contact support to initiate a return."
+    },
+    {
+      "question": "Do you ship internationally?",
+      "answer": "Yes, we ship to most countries worldwide. International shipping rates and times vary depending on the destination."
+    },
+    {
+      "question": "How do I contact customer support?",
+      "answer": "You can reach our customer support team via email at support@example.com or by calling 1-800-123-4567 during business hours."
+    },
+    {
+      "question": "Can I change or cancel my order?",
+      "answer": "If you need to change or cancel your order, please contact us immediately. We process orders quickly, but we will do our best to accommodate your request if the order hasn't shipped yet."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept major credit cards (Visa, MasterCard, American Express, Discover), PayPal, and Apple Pay."
+    },
+    {
+      "question": "Are my payment details secure?",
+      "answer": "Yes, our website uses SSL encryption to ensure that your personal and payment information is kept secure."
+    }
+  ]
+}
